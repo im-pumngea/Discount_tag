@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1f2937;
+    background: #f6f1eb;
+}
+.container {
+  background-color: white;
+  display: flex;
+  width: 650px;
+  border-radius: 20px; 
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+.card-image {
+  flex: 1;
+  background: linear-gradient(160deg, #355c4d, #7a9e7e);
+}
+.card {
+  flex: 1;
+  padding: 35px;
+  display: flex;
+  flex-direction:column;
+}
+.perfume {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  color: #6b7880;
+  margin-bottom: 15px;
+}
+.product {
+  font-size: 25px;
+  color: rgb(43, 34, 34); 
+  margin-bottom: 15px;
+}
+.description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: grey;
+  margin-bottom: 15px;
+}
+.price {
+  display: flex;
+  align-items: center;
+  gap:25px;
+  margin-bottom: 20px;
+}
+.current-price {
+  font-size: 32px;
+  color: #166534;
+  font-weight: 700;
+}
+
+.old-price {
+  font-size: 14px;
+  color: grey;
+  text-decoration: line-through;
+}
+button {
+  background-color: #166534;
+  color: #ffffff;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 16px;
+  border-radius: 9px;
+}
+
+button:hover {
+  background-color: #133924;
+}
